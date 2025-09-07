@@ -1,0 +1,14 @@
+0 apple_fresh
+1 apple_nearspoiled
+2 apple_spoiled
+3 tomato_fresh
+4 tomato_nearspoiled
+5 tomato_spoiled
+6 rice_fresh
+7 rice_spoiled
+8 leftovers_unknown
+9 cake_fresh
+10 cake_spoiled
+11 lettuce_fresh
+12 lettuce_nearspoiled
+13 lettuce_spoiled
